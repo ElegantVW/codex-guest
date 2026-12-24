@@ -1,5 +1,25 @@
 # Pixie changelog
 
+## v0.3.25 slash args just work (2026-12-23)
+
+- Typing arguments after a slash command no longer reads as "unknown command": matching is by the command word, so `/wish a cat on the moon` stays known all the way through. The live hint goes quiet once free text starts.
+- `/wish` menu entry reworded — everything after `/wish` is the prompt, no placeholder syntax to learn.
+
+## v0.3.24 context tokens, /plan, model choice (2026-12-23)
+
+- **Context bar in tokens:** the chat title now shows `~{used}/{ceiling} tok` next to the prompt-window meter — estimated tokens used so far (chars/4) against the live model's context window (e.g. `~6.3k/16k tok`).
+- **`/plan [view|drop|build]`** — planning mode upgrade: view the session plan any time (painted as a card in the braid), drop it, or approve-and-hop to Build from the prompt (same transition logging as the post-plan menu). Build now also works through the active plan step by step, naming the step before each move.
+- **`/image [name]`** — pick the image generator for `/wish` and chat `generate_image` from the menagerie-registered image models (`kind: image`). No arg cycles; with an argument a floating picker filters as you type (Up/Down, Tab completes, Enter saves to prefs). The forge uses the picked model before falling back to the imp slot / SDXL / SD-turbo defaults.
+- **`/auto [model]`** — choose the model Auto (everyone else / away) replies with instead of the default. Saved to prefs; the auto unit applies it to the `pixie-auto` menagerie app at startup. Same popup picker mechanics as `/model`.
+- `/model`, `/image` and `/auto` share one picker implementation; the `/model` popup title now reflects which list is shown.
+
+## v0.3.23 undo, wish, model picker (2026-12-23)
+
+- `/undo` — every local file Pixie writes or edits is journaled; `/undo` reverts the last file-touch card (repeated calls walk back one step at a time). Bash-written files stay out of the journal.
+- `/wish <prompt>` — image generation straight from the prompt: same `generate_image` path as chat (confirm-gated, abortable, paints the PNG in the braid).
+- `/model <filter>` — popup model picker: after a space, a floating menu lists the registered chat models matching the typed filter (substring, case-insensitive). Up/Down move, Tab completes the highlighted name, Enter selects it and applies the Menagerie mouth-hop. Bare `/model` + Enter keeps the old cycle behavior; the picker is refused in contact sessions like the command.
+- Slash hint no longer overwrites the status line while the model picker is up.
+
 ## v0.3.22 slash commands (2026-12-23)
 
 - The TUI prompt now has a **slash-command system** with a floating popup: typing `/` opens a bordered command menu above the prompt box (matching commands + descriptions, live-filtered as you type, Up/Down to move, Tab to complete, Enter executes an exact command or completes an incomplete one). Unknown commands no longer fall through to the model as chat text.
