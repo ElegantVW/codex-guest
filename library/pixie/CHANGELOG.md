@@ -1,5 +1,13 @@
 # Pixie changelog
 
+## v0.3.28 encoder path fix (2026-12-24)
+
+- The qwen-image `llm` key names another registry entry; it is now resolved through the registry (falling back to a plain models-dir path) instead of being treated as a literal filename — the missing `-Q2_K.gguf` suffix made sd-cli fail with "the forge wrote no picture".
+
+## v0.3.27 registry key fix (2026-12-24)
+
+- qwen-image companion lookup used the file *name* (with `.gguf`) against registry keys that carry no extension, so `/wish` failed with "no text encoder registered". Now matches on the file stem.
+
 ## v0.3.26 qwen-image forge (2026-12-24)
 
 - The forge knows Qwen-Image 2.1 Turbo now: standalone denoiser + Qwen3-VL text encoder (`--llm`) + separate VAE, 8 steps at CFG 1 on the checkpoint's fixed sigma schedule, flash attention, 1024×1024. Companion weights are registered on the model's menagerie entry (`llm`/`vae` keys); missing ones fail with an honest message instead of a silent empty output.
