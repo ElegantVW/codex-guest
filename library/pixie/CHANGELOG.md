@@ -1,5 +1,20 @@
 # Pixie changelog
 
+## v0.3.31 steady voice, honest ceilings (2026-12-24)
+
+- The tongue now sings with one voice: the TTS guest gets a fixed `--seed` (0 made the VoiceDesign tongue roll a fresh timbre for every sentence — the drift you could hear mid-reply). Verified deterministic: same text + seed twice produces identical audio apart from the watermark payload.
+- Numbered lists no longer shatter the speech units: "1." / "2." / "3.14" glue to the text that follows instead of becoming their own spoken fragments, so the tongue no longer stops mid-sentence and restarts on list-style answers.
+- Replies that hit the token ceiling are no longer silent about it: the ceiling went 2048 → 8192 tokens, `finish_reason: length` is detected in the stream, and a cut reply gets an honest "…reply hit the token ceiling — say \"go on\" for the rest" marker. If a reply still looks short *without* the marker, it is a display question, not a compute one.
+
+## v0.3.30 image slot lives in menagerie (2026-12-24)
+
+- The chosen image model is now the menagerie `pixie` `image` slot, not a ui.json-only pref. `/image <name>` writes both (menagerie first, ui.json as fallback note if the steward refuses), so menagerie's per-function picker and Pixie's always agree, and other house tools can see which generator Pixie will use.
+- `image_model()` resolves the menagerie slot first and falls back to the old ui.json value, so nothing breaks on houses without the new slot.
+
+## v0.3.29 tts out of the chat list (2026-12-24)
+
+- `/model` (and the auto-reply picker) no longer offer TTS weights (`kokoro`, `qwen3-tts`); they pair with the menagerie upgrade that kind-guards slots and lists every tenant function.
+
 ## v0.3.28 encoder path fix (2026-12-24)
 
 - The qwen-image `llm` key names another registry entry; it is now resolved through the registry (falling back to a plain models-dir path) instead of being treated as a literal filename — the missing `-Q2_K.gguf` suffix made sd-cli fail with "the forge wrote no picture".
