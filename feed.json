@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated": "2026-12-24T02:44:17Z",
-  "pack_sha": "5d70c3305f1a7db7d6e42caa4881235bcc01e7a35d2fa7ac5f286e8ecc0fe840",
+  "generated": "2026-12-24T09:24:22Z",
+  "pack_sha": "81f5aa32132e19f7b6c53ff58f476677ab48aabb633bb3863ba3cc3a137292de",
   "creatures": [
     {
       "name": "kindling",
@@ -15,9 +15,9 @@
       "name": "bulwark",
       "blurb": "lock and guard",
       "url": "https://github.com/ElegantVW/bulwark",
-      "commit": "v0.9.10: ports by choice, every change journaled",
-      "date": "2026-12-24T02:27:26Z",
-      "sha": "f4252e3"
+      "commit": "watch: journal retention is the user's choice",
+      "date": "2026-12-24T09:18:41Z",
+      "sha": "a0a2907"
     },
     {
       "name": "pixie",

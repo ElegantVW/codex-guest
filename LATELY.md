@@ -6,7 +6,7 @@ RSS: https://raw.githubusercontent.com/ElegantVW/codex-guest/main/feed.xml
 
 Codex is a studio window: download the exe. Now / Lately / Next. RSS if you only want headlines.
 
-- **bulwark** — v0.9.10: ports by choice, every change journaled (2026-12-24) · [lock and guard](https://github.com/ElegantVW/bulwark)
+- **bulwark** — watch: journal retention is the user's choice (2026-12-24) · [lock and guard](https://github.com/ElegantVW/bulwark)
 - **pixie** — pixie 0.3.37: the pane turns to face the recap (2026-12-24) · [helper, no cloud](https://github.com/ElegantVW/pixie)
 - **scroll** — pixie lesson: Options Auto covers WhatsApp (2026-11-06) · [house book](https://github.com/ElegantVW/scroll)
 - **grove** — grove: Request work, no pay buttons, Codex feed that fails loud (2026-10-31) · [the front door](https://github.com/ElegantVW/grove)
