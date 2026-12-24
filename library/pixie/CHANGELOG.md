@@ -1,5 +1,17 @@
 # Pixie changelog
 
+## v0.3.36 manual /compact works again (2026-12-24)
+
+- Braid-only compacts: after a successful compaction the window is light, so `should_compact` said "no" — and the manual `/compact` retry loop bowed to it and returned an empty recap without even trying. The gate is gone from `maybe_compact`; a hand-called compact always runs (auto-compact still gated by `should_compact` elsewhere), and `request_compact` still refuses an empty seed. 160 tests pass.
+
+## v0.3.35 /compact gets its own picker (2026-12-24)
+
+- `/compact` and `/compact view` were two different verbs wearing one word. Now `/compact` braids as before, and `/compact ` (space) pops a picker like `/model`: "braid a compact now" or "view the recap in the pane", arrow-key and type-to-filter. The options card gained a Compact row (recap visible/hidden, enter or ◀▶ toggles).
+
+## v0.3.34 the compact recap can be seen (2026-12-24)
+
+- The compact blob used to be invisible — you could watch the bar drop and never know what the recap said. `/compact view` (or show/hide/on/off) toggles the recap as a dim "✦ compact ✦" bubble in the pane, persisted in ui.json like the other toggles; plain `/compact` still braids one.
+
 ## v0.3.33 one tongue, compacts that land (2026-12-24)
 
 - Two tongue guests could end up sharing port 8084 (SO_REUSEPORT) and the kernel bounced each clip's connection between them — one sentence, two voices. `ensure_tongue` now holds its lock across the whole spawn+wait, and clears any leaked guest before spawning, so exactly one server ever owns the port.
