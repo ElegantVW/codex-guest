@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated": "2026-12-24T00:11:44Z",
-  "pack_sha": "d5dd6f2a93aedb396b5b06996116b4c8356dc5dd06047ca84d965818092fe7ce",
+  "generated": "2026-12-24T00:32:48Z",
+  "pack_sha": "87df34e8ff9e861c2e34084dba8444331331396c0b90c8b9399bef73793d3a1f",
   "creatures": [
     {
       "name": "kindling",
@@ -23,9 +23,9 @@
       "name": "pixie",
       "blurb": "helper, no cloud",
       "url": "https://github.com/ElegantVW/pixie",
-      "commit": "pixie 0.3.25: slash arguments stop reading as unknown commands",
-      "date": "2026-12-24T00:10:42Z",
-      "sha": "729111c"
+      "commit": "pixie 0.3.26: qwen-image forge",
+      "date": "2026-12-24T00:26:15Z",
+      "sha": "d560942"
     },
     {
       "name": "magpie",
