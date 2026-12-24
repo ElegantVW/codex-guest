@@ -4,12 +4,12 @@
     <title>ElegantVW — lately</title>
     <link>https://github.com/ElegantVW/codex-guest</link>
     <description>What uncle has been building. Public Grove shelf.</description>
-    <lastBuildDate>2026-12-24T02:23:38Z</lastBuildDate>
+    <lastBuildDate>2026-12-24T02:44:17Z</lastBuildDate>
     <item>
       <title>Now — studio window</title>
       <link>https://github.com/ElegantVW/codex-guest</link>
-      <guid isPermaLink="false">codex-now-8fb6ab9f1b671404031eab7a728ca7456b6972d704f6ecd4786501c3541b3f5b</guid>
-      <pubDate>2026-12-24T02:23:38Z</pubDate>
+      <guid isPermaLink="false">codex-now-5d70c3305f1a7db7d6e42caa4881235bcc01e7a35d2fa7ac5f286e8ecc0fe840</guid>
+      <pubDate>2026-12-24T02:44:17Z</pubDate>
       <description>Work in flight. Open the exe, tab Now.</description>
     </item>
     <item>
@@ -20,10 +20,10 @@
       <description>first light</description>
     </item>
     <item>
-      <title>bulwark: router: extra LAN weaves (house AP) remembered and rebuilt on sync</title>
+      <title>bulwark: v0.9.10: ports by choice, every change journaled</title>
       <link>https://github.com/ElegantVW/bulwark</link>
-      <guid isPermaLink="false">https://github.com/ElegantVW/bulwark/commit/b4cdea2</guid>
-      <pubDate>2026-12-24T02:22:50Z</pubDate>
+      <guid isPermaLink="false">https://github.com/ElegantVW/bulwark/commit/f4252e3</guid>
+      <pubDate>2026-12-24T02:27:26Z</pubDate>
       <description>lock and guard</description>
     </item>
     <item>

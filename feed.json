@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated": "2026-12-24T02:23:38Z",
-  "pack_sha": "8fb6ab9f1b671404031eab7a728ca7456b6972d704f6ecd4786501c3541b3f5b",
+  "generated": "2026-12-24T02:44:17Z",
+  "pack_sha": "5d70c3305f1a7db7d6e42caa4881235bcc01e7a35d2fa7ac5f286e8ecc0fe840",
   "creatures": [
     {
       "name": "kindling",
@@ -15,9 +15,9 @@
       "name": "bulwark",
       "blurb": "lock and guard",
       "url": "https://github.com/ElegantVW/bulwark",
-      "commit": "router: extra LAN weaves (house AP) remembered and rebuilt on sync",
-      "date": "2026-12-24T02:22:50Z",
-      "sha": "b4cdea2"
+      "commit": "v0.9.10: ports by choice, every change journaled",
+      "date": "2026-12-24T02:27:26Z",
+      "sha": "f4252e3"
     },
     {
       "name": "pixie",
