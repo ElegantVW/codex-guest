@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated": "2026-12-26T12:05:52Z",
-  "pack_sha": "7678ff3374bce1c952b1efe882658be80445152fdef63c1eee3040cc3ff76f4c",
+  "generated": "2026-12-26T14:26:32Z",
+  "pack_sha": "642974b3e5e56e08670bfca79650db6a1d3e917d49961d7deb09a70cfa9d547f",
   "creatures": [
     {
       "name": "kindling",
@@ -15,17 +15,17 @@
       "name": "bulwark",
       "blurb": "lock and guard",
       "url": "https://github.com/ElegantVW/bulwark",
-      "commit": "bulwark: v0.9.14 — the vault arcade",
-      "date": "2026-12-26T11:47:23Z",
-      "sha": "ee0ed70"
+      "commit": "vault: stop the tripwire alarm from clipping its own ceiling",
+      "date": "2026-12-26T14:25:49Z",
+      "sha": "b4e961d"
     },
     {
       "name": "pixie",
       "blurb": "helper, no cloud",
       "url": "https://github.com/ElegantVW/pixie",
-      "commit": "pixie 0.3.37: the pane turns to face the recap",
-      "date": "2026-12-24T02:04:19Z",
-      "sha": "59193a7"
+      "commit": "kokoro tongue: one fixed pixie voice, same every run",
+      "date": "2026-12-26T14:25:56Z",
+      "sha": "9263f2e"
     },
     {
       "name": "magpie",
