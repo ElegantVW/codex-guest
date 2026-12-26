@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated": "2026-12-26T10:17:39Z",
-  "pack_sha": "8379776888f486e66fac4f13883c7063f4cf256eb32be155bdec192a68e16841",
+  "generated": "2026-12-26T10:39:52Z",
+  "pack_sha": "4cfb1c65181908fd703944fd1d91425886d42216fa3561f129802695ed9df9fa",
   "creatures": [
     {
       "name": "kindling",
@@ -15,9 +15,9 @@
       "name": "bulwark",
       "blurb": "lock and guard",
       "url": "https://github.com/ElegantVW/bulwark",
-      "commit": "aegis stats: show address family per rule (ip/ip6)",
-      "date": "2026-12-26T10:08:26Z",
-      "sha": "45abff9"
+      "commit": "aegis stats --live: compact fixed-height frame, drawn in place",
+      "date": "2026-12-26T10:38:35Z",
+      "sha": "48cf447"
     },
     {
       "name": "pixie",
