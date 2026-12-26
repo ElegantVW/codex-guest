@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated": "2026-12-24T09:24:22Z",
-  "pack_sha": "81f5aa32132e19f7b6c53ff58f476677ab48aabb633bb3863ba3cc3a137292de",
+  "generated": "2026-12-26T09:56:08Z",
+  "pack_sha": "5c462960326e30057a943ed0690dd8dd4f508213576f97808be77dc2f8213f17",
   "creatures": [
     {
       "name": "kindling",
@@ -15,9 +15,9 @@
       "name": "bulwark",
       "blurb": "lock and guard",
       "url": "https://github.com/ElegantVW/bulwark",
-      "commit": "watch: journal retention is the user's choice",
-      "date": "2026-12-24T09:18:41Z",
-      "sha": "a0a2907"
+      "commit": "v0.9.11: aegis stats — firewall verdicts counted and journaled",
+      "date": "2026-12-26T09:52:47Z",
+      "sha": "f89e2a3"
     },
     {
       "name": "pixie",
