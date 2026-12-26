@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated": "2026-12-26T16:19:10Z",
-  "pack_sha": "98de92891c323f39028f0114f8442b727df136b52b773fb6b1a9da36ec0eacb0",
+  "generated": "2026-12-26T19:17:23Z",
+  "pack_sha": "b8f3fd1c7fb4c8d3797276dcab0484d8f7542e04e07a9e2094be0a5f48772934",
   "creatures": [
     {
       "name": "kindling",
@@ -23,9 +23,9 @@
       "name": "pixie",
       "blurb": "helper, no cloud",
       "url": "https://github.com/ElegantVW/pixie",
-      "commit": "Tool calling: stop freelancing after a blocked call; add --yes one-shot",
-      "date": "2026-12-26T15:48:10Z",
-      "sha": "512f14e"
+      "commit": "pixie 0.3.38: approval modes (/approve off|bash|dark) and no round cap",
+      "date": "2026-12-26T19:13:29Z",
+      "sha": "e8e44f9"
     },
     {
       "name": "magpie",
@@ -95,9 +95,9 @@
       "name": "faeOS",
       "blurb": "pink house, offline",
       "url": "https://github.com/ElegantVW/faeOS",
-      "commit": "Jana: close escalates to kill; explicit kill bind",
-      "date": "2026-12-26T16:04:21Z",
-      "sha": "17bcc42"
+      "commit": "jana-notifyd: fix 100% CPU spin in the event loop",
+      "date": "2026-12-26T19:16:03Z",
+      "sha": "82f5aeb"
     },
     {
       "name": "grove",

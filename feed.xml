@@ -4,12 +4,12 @@
     <title>ElegantVW — lately</title>
     <link>https://github.com/ElegantVW/codex-guest</link>
     <description>What uncle has been building. Public Grove shelf.</description>
-    <lastBuildDate>2026-12-26T16:19:10Z</lastBuildDate>
+    <lastBuildDate>2026-12-26T19:17:23Z</lastBuildDate>
     <item>
       <title>Now — studio window</title>
       <link>https://github.com/ElegantVW/codex-guest</link>
-      <guid isPermaLink="false">codex-now-98de92891c323f39028f0114f8442b727df136b52b773fb6b1a9da36ec0eacb0</guid>
-      <pubDate>2026-12-26T16:19:10Z</pubDate>
+      <guid isPermaLink="false">codex-now-b8f3fd1c7fb4c8d3797276dcab0484d8f7542e04e07a9e2094be0a5f48772934</guid>
+      <pubDate>2026-12-26T19:17:23Z</pubDate>
       <description>Work in flight. Open the exe, tab Now.</description>
     </item>
     <item>
@@ -27,10 +27,10 @@
       <description>lock and guard</description>
     </item>
     <item>
-      <title>pixie: Tool calling: stop freelancing after a blocked call; add --yes one-shot</title>
+      <title>pixie: pixie 0.3.38: approval modes (/approve off|bash|dark) and no round cap</title>
       <link>https://github.com/ElegantVW/pixie</link>
-      <guid isPermaLink="false">https://github.com/ElegantVW/pixie/commit/512f14e</guid>
-      <pubDate>2026-12-26T15:48:10Z</pubDate>
+      <guid isPermaLink="false">https://github.com/ElegantVW/pixie/commit/e8e44f9</guid>
+      <pubDate>2026-12-26T19:13:29Z</pubDate>
       <description>helper, no cloud</description>
     </item>
     <item>
@@ -90,10 +90,10 @@
       <description>house book</description>
     </item>
     <item>
-      <title>faeOS: Jana: close escalates to kill; explicit kill bind</title>
+      <title>faeOS: jana-notifyd: fix 100% CPU spin in the event loop</title>
       <link>https://github.com/ElegantVW/faeOS</link>
-      <guid isPermaLink="false">https://github.com/ElegantVW/faeOS/commit/17bcc42</guid>
-      <pubDate>2026-12-26T16:04:21Z</pubDate>
+      <guid isPermaLink="false">https://github.com/ElegantVW/faeOS/commit/82f5aeb</guid>
+      <pubDate>2026-12-26T19:16:03Z</pubDate>
       <description>pink house, offline</description>
     </item>
     <item>
