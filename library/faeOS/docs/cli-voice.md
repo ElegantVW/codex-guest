@@ -23,6 +23,10 @@ Machine form is always valid. Human form is optional sugar.
 
 ## Syntax trees (by creature)
 
+### Knock (instrument — PO-33)
+
+Bare `knock` opens the window.
+
 ### Siren (aware — music)
 
 ```

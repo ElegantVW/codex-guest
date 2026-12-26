@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated": "2026-12-26T14:49:12Z",
-  "pack_sha": "0aeb25fc1e25ea86b2253020df28d3a71c519f46a0b38d1a4dd0113034cd1f9c",
+  "generated": "2026-12-26T15:11:42Z",
+  "pack_sha": "acffa23c0520fa4c8a80e5e9daee477238bf233f05791364ca72299c032348aa",
   "creatures": [
     {
       "name": "kindling",
@@ -95,9 +95,9 @@
       "name": "faeOS",
       "blurb": "pink house, offline",
       "url": "https://github.com/ElegantVW/faeOS",
-      "commit": "crystal: unify WM overlays (picom/fae-wm) under crystal TUI frame",
-      "date": "2026-10-27T22:09:40Z",
-      "sha": "4d81ffc"
+      "commit": "install.sh: build the Ether engine; pkglist trimmed",
+      "date": "2026-12-26T14:54:53Z",
+      "sha": "96493ac"
     },
     {
       "name": "grove",
@@ -202,6 +202,7 @@
     "library/faeOS/docs/plans/menagerie.md",
     "library/faeOS/docs/plans/spellbook.md",
     "library/faeOS/docs/plans/alchemy.md",
+    "library/faeOS/docs/plans/knock.md",
     "library/faeOS/docs/plans/goblin.md",
     "library/faeOS/docs/plans/pixie.md",
     "library/faeOS/docs/plans/summon.md",
