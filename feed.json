@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated": "2026-12-26T15:58:22Z",
-  "pack_sha": "db41005693a7207c08ffcd29dd8a317f88debf82a1a7acbddd023ff185af16bc",
+  "generated": "2026-12-26T16:19:10Z",
+  "pack_sha": "98de92891c323f39028f0114f8442b727df136b52b773fb6b1a9da36ec0eacb0",
   "creatures": [
     {
       "name": "kindling",
@@ -95,9 +95,9 @@
       "name": "faeOS",
       "blurb": "pink house, offline",
       "url": "https://github.com/ElegantVW/faeOS",
-      "commit": "Audit fixes: notifyd use-after-free, reload zombie WM",
-      "date": "2026-12-26T15:39:47Z",
-      "sha": "6a9d4e5"
+      "commit": "Jana: close escalates to kill; explicit kill bind",
+      "date": "2026-12-26T16:04:21Z",
+      "sha": "17bcc42"
     },
     {
       "name": "grove",
