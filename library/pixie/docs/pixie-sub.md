@@ -4,7 +4,7 @@ Video in, `.srt` out. No cloud, no whisper.cpp by hand, no Python.
 
 ```
 pixie-sub movie.mp4                 # movie.srt next to it
-pixie-sub -l pt movie.mkv           # force Portuguese
+pixie-sub -l de movie.mkv           # force German instead of auto-detect
 pixie-sub -f vtt -o /tmp/caps clip.webm
 pixie-sub -ng -t 8 long.mp4         # park the GPU llama first
 ```
@@ -74,6 +74,21 @@ crispasr 0.8.48 (git cc114d2b, backends cpu,vulkan), Vulkan0 = AMD Radeon RX 570
 - `-f vtt` emits a valid `WEBVTT` header.
 - Silence-only wav → one `[BLANK_AUDIO]` cue, exit 0.
 - Bad option, missing file, no args → usage + `next:` line.
+
+## Output hygiene
+
+`pixie-sub` writes the subtitle **beside the video**, and the extracted wav goes to a
+`mktemp -d` that the EXIT trap removes. Nothing else is kept: no corpus, no cache of
+what was transcribed, no log of filenames.
+
+That default is the one thing to watch. Run it on a file that lives inside a git tree
+and the `.srt` lands next to `HEAD`, where `git add -A` will happily swallow it. So:
+
+- `.gitignore` covers `*.srt`, `*.vtt`, `*.ass`, `*.ssa`, `*.wav`, `sub/`, `sub-notes.md`.
+- Prefer `-o` to a scratch path outside the tree when the source is sensitive:
+  `pixie-sub -o "$HOME/.cache/pixie/sub/clip" clip.mkv`.
+- The tool itself is language-agnostic. `-l` is just a hint to whisper; there is no
+  profile, no preset, no per-language config anywhere in the repo.
 
 ## Not yet
 

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated": "2026-12-26T21:14:05Z",
-  "pack_sha": "1d844f1a1cf3f98d0b827ebd7e6f62ffa2f64f81735480ec9aea5b68b1ec5a81",
+  "generated": "2026-12-26T21:35:08Z",
+  "pack_sha": "b463714935878e60698edc1d8a12f987ae6616a94de313104c35298eb5fe2805",
   "creatures": [
     {
       "name": "kindling",
@@ -23,9 +23,9 @@
       "name": "pixie",
       "blurb": "helper, no cloud",
       "url": "https://github.com/ElegantVW/pixie",
-      "commit": "pixie-sub: local subtitles, ffmpeg audio -> crispasr whisper -> SRT",
-      "date": "2026-12-26T20:54:02Z",
-      "sha": "4a32635"
+      "commit": "pixie-sub: output hygiene, keep transcripts out of git",
+      "date": "2026-12-26T21:19:48Z",
+      "sha": "44cd227"
     },
     {
       "name": "magpie",
