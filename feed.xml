@@ -4,12 +4,12 @@
     <title>ElegantVW — lately</title>
     <link>https://github.com/ElegantVW/codex-guest</link>
     <description>What uncle has been building. Public Grove shelf.</description>
-    <lastBuildDate>2026-12-26T15:11:42Z</lastBuildDate>
+    <lastBuildDate>2026-12-26T15:58:22Z</lastBuildDate>
     <item>
       <title>Now — studio window</title>
       <link>https://github.com/ElegantVW/codex-guest</link>
-      <guid isPermaLink="false">codex-now-acffa23c0520fa4c8a80e5e9daee477238bf233f05791364ca72299c032348aa</guid>
-      <pubDate>2026-12-26T15:11:42Z</pubDate>
+      <guid isPermaLink="false">codex-now-db41005693a7207c08ffcd29dd8a317f88debf82a1a7acbddd023ff185af16bc</guid>
+      <pubDate>2026-12-26T15:58:22Z</pubDate>
       <description>Work in flight. Open the exe, tab Now.</description>
     </item>
     <item>
@@ -27,10 +27,10 @@
       <description>lock and guard</description>
     </item>
     <item>
-      <title>pixie: kokoro tongue: one fixed pixie voice, same every run</title>
+      <title>pixie: Tool calling: stop freelancing after a blocked call; add --yes one-shot</title>
       <link>https://github.com/ElegantVW/pixie</link>
-      <guid isPermaLink="false">https://github.com/ElegantVW/pixie/commit/9263f2e</guid>
-      <pubDate>2026-12-26T14:25:56Z</pubDate>
+      <guid isPermaLink="false">https://github.com/ElegantVW/pixie/commit/512f14e</guid>
+      <pubDate>2026-12-26T15:48:10Z</pubDate>
       <description>helper, no cloud</description>
     </item>
     <item>
@@ -90,10 +90,10 @@
       <description>house book</description>
     </item>
     <item>
-      <title>faeOS: install.sh: build the Ether engine; pkglist trimmed</title>
+      <title>faeOS: Audit fixes: notifyd use-after-free, reload zombie WM</title>
       <link>https://github.com/ElegantVW/faeOS</link>
-      <guid isPermaLink="false">https://github.com/ElegantVW/faeOS/commit/96493ac</guid>
-      <pubDate>2026-12-26T14:54:53Z</pubDate>
+      <guid isPermaLink="false">https://github.com/ElegantVW/faeOS/commit/6a9d4e5</guid>
+      <pubDate>2026-12-26T15:39:47Z</pubDate>
       <description>pink house, offline</description>
     </item>
     <item>

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated": "2026-12-26T15:11:42Z",
-  "pack_sha": "acffa23c0520fa4c8a80e5e9daee477238bf233f05791364ca72299c032348aa",
+  "generated": "2026-12-26T15:58:22Z",
+  "pack_sha": "db41005693a7207c08ffcd29dd8a317f88debf82a1a7acbddd023ff185af16bc",
   "creatures": [
     {
       "name": "kindling",
@@ -23,9 +23,9 @@
       "name": "pixie",
       "blurb": "helper, no cloud",
       "url": "https://github.com/ElegantVW/pixie",
-      "commit": "kokoro tongue: one fixed pixie voice, same every run",
-      "date": "2026-12-26T14:25:56Z",
-      "sha": "9263f2e"
+      "commit": "Tool calling: stop freelancing after a blocked call; add --yes one-shot",
+      "date": "2026-12-26T15:48:10Z",
+      "sha": "512f14e"
     },
     {
       "name": "magpie",
@@ -95,9 +95,9 @@
       "name": "faeOS",
       "blurb": "pink house, offline",
       "url": "https://github.com/ElegantVW/faeOS",
-      "commit": "install.sh: build the Ether engine; pkglist trimmed",
-      "date": "2026-12-26T14:54:53Z",
-      "sha": "96493ac"
+      "commit": "Audit fixes: notifyd use-after-free, reload zombie WM",
+      "date": "2026-12-26T15:39:47Z",
+      "sha": "6a9d4e5"
     },
     {
       "name": "grove",
