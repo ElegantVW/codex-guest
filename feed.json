@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated": "2026-12-26T19:39:58Z",
-  "pack_sha": "e8e24516d19a91dac7ad40baa1dff1fffa4031e8b3d1f2adfb91b4a6fddbb179",
+  "generated": "2026-12-26T20:04:34Z",
+  "pack_sha": "bec5bb8e487bef3bc19f549531ab98a135f14c06249c627a2bc8cd52bf836979",
   "creatures": [
     {
       "name": "kindling",
@@ -15,9 +15,9 @@
       "name": "bulwark",
       "blurb": "lock and guard",
       "url": "https://github.com/ElegantVW/bulwark",
-      "commit": "v0.9.16: compress and limit the alarm so the amp never clips",
-      "date": "2026-12-26T14:38:29Z",
-      "sha": "dc1f494"
+      "commit": "bulwark 0.9.19: keep ANSI highlight when truncating long rows",
+      "date": "2026-12-26T19:54:31Z",
+      "sha": "b17202c"
     },
     {
       "name": "pixie",
