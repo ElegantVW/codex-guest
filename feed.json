@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated": "2026-12-26T09:56:08Z",
-  "pack_sha": "5c462960326e30057a943ed0690dd8dd4f508213576f97808be77dc2f8213f17",
+  "generated": "2026-12-26T10:17:39Z",
+  "pack_sha": "8379776888f486e66fac4f13883c7063f4cf256eb32be155bdec192a68e16841",
   "creatures": [
     {
       "name": "kindling",
@@ -15,9 +15,9 @@
       "name": "bulwark",
       "blurb": "lock and guard",
       "url": "https://github.com/ElegantVW/bulwark",
-      "commit": "v0.9.11: aegis stats — firewall verdicts counted and journaled",
-      "date": "2026-12-26T09:52:47Z",
-      "sha": "f89e2a3"
+      "commit": "aegis stats: show address family per rule (ip/ip6)",
+      "date": "2026-12-26T10:08:26Z",
+      "sha": "45abff9"
     },
     {
       "name": "pixie",
