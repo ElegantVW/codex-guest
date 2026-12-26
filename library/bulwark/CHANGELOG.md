@@ -1,5 +1,63 @@
 # Bulwark changelog
 
+## v0.9.13 — the ward acts, the vault answers (2026-12-26)
+
+- **Ward remediation.** Ward findings now carry the owning pid (and comm).
+  In the TUI Ward screen, `K` on a finding asks to stop that process —
+  `y` confirms (kills inline when you own it), Esc cancels. On the CLI:
+  `bulwark wardkill <pid>` (elevates itself only when the target runs as
+  another user). Every kill is journaled to `logs/ports.jsonl` as
+  `process-kill / ward-remediation`. Refuses pid ≤ 1 and itself; SIGTERM
+  with a 3-second grace, then SIGKILL, and reports honestly what died.
+- **Honeypot Vault, phase 1.** `bulwark vault init` writes three decoy
+  vaults — fake IDs, fake cards (Luhn-valid), fake medical records — plus
+  RSA-lookalike canary key pairs and a `beep.wav`, all marked DECOY, under
+  `~/.local/share/faeos/bulwark/vault/`. `bulwark vault serve` opens three
+  protocol-costume doors (2121 ftp-ish ids, 8022 ssh-ish cards, 1337
+  http-ish medical) as the invoking user, never root. Any connection that
+  sends data trips the tripwire: journaled `honeypot-touch` event,
+  `ALERT.json` updated, `vault/alerts.log` line, and a beep through the
+  first available player. `bulwark vault status` and TUI menu 9 show the
+  material and touch counts; a fresh touch (24h) turns the home posture
+  to CARE and shows a TRIPWIRE line. `bulwark vault install` writes a
+  hardened user systemd unit (NoNewPrivileges, ProtectSystem=strict,
+  PrivateTmp, restricted address families) to keep the doors open.
+- **Ward screen honesty.** The kill prompt notes that a deleted exe is
+  often benign (a package updated while it ran).
+- **Docs.** README CLI block gained `wardkill`, `aegis stats/port`, and
+  `vault`; the tour gained a decoy-doors page; ADVERSARIAL card T8 added
+  (vault must never serve real material and must run unprivileged).
+- Evidence: house 52 + glass 2 tests pass (5 new vault tests: base64
+  vectors, Luhn, PEM costume shape, WAV header, alert freshness math).
+  Live smoke test: `vault init` → `vault serve` → knock on 2121 →
+  tripwire journal + ALERT.json + alerts.log all fired, then daemon
+  stopped cleanly.
+
+## v0.9.12 — the ledger, visible (2026-12-26)
+
+- **`aegis stats --live`.** Both tables — firewall verdicts and the live
+  wire — redraw in place every `--every` seconds (default 2). The frame is
+  width- and height-aware: columns shrink widest-first (cells truncate with
+  `…` at a 3-char floor) and the wire table shows as many rows as the window
+  fits, then `(+N more connections)`. Rendered via a new hand-rolled
+  box-drawing `table` module (no new dependencies). One-shot `stats` keeps
+  the full tables.
+- **`aegis port who`.** Who owns each end of every live TCP connection, read
+  from /proc (no ss/netstat). Loopback pairs collapse to one line from the
+  client end (`zen(9123) → 127.0.0.1:8080 — served by llama-server(4431)`).
+  Inbound is judged by OUR end of the wire — a fix from live testing where
+  outbound dials to :443 were mislabeled because something local also
+  listens on 443.
+- **Fam column** in the stats table (ip/ip6 from the rule's saddr length);
+  journaled events now say `ip port 8080` vs `ip6 port 8080`.
+- **Tutorial** grew three pages: Ports by choice (menu 8, profiles, open/
+  close), The ledger (stats / --live / port who / the journal file), and the
+  home-screen page now lists menu 8. Scroll's Bulwark lesson updated to
+  match.
+- Evidence: house 47 + glass 2 tests pass (5 table tests incl. a 9-column
+  narrow-terminal case; sentinel connection-pairing tests incl. the zen
+  outbound-to-443 regression).
+
 ## v0.9.11 — verdict evidence + TUI menu fix (2026-12-24)
 
 - **Phase 1.5, verdict counters.** Every port rule (allow in/out, deny in) now

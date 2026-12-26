@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated": "2026-12-26T10:39:52Z",
-  "pack_sha": "4cfb1c65181908fd703944fd1d91425886d42216fa3561f129802695ed9df9fa",
+  "generated": "2026-12-26T11:00:10Z",
+  "pack_sha": "d6e92cda2e219e62bbd327cd606294d3bc51605dcbba934d50b2b675f6bd7d18",
   "creatures": [
     {
       "name": "kindling",
@@ -15,9 +15,9 @@
       "name": "bulwark",
       "blurb": "lock and guard",
       "url": "https://github.com/ElegantVW/bulwark",
-      "commit": "aegis stats --live: compact fixed-height frame, drawn in place",
-      "date": "2026-12-26T10:38:35Z",
-      "sha": "48cf447"
+      "commit": "bulwark: v0.9.13 — ward remediation + honeypot Vault phase 1",
+      "date": "2026-12-26T10:53:56Z",
+      "sha": "07350cd"
     },
     {
       "name": "pixie",
@@ -87,9 +87,9 @@
       "name": "scroll",
       "blurb": "house book",
       "url": "https://github.com/ElegantVW/scroll",
-      "commit": "pixie lesson: Options Auto covers WhatsApp",
-      "date": "2026-11-06T03:03:59Z",
-      "sha": "e0cb3a9"
+      "commit": "scroll: Bulwark lesson — Vault decoy doors + ward remediation",
+      "date": "2026-12-26T10:53:35Z",
+      "sha": "3929989"
     },
     {
       "name": "faeOS",
