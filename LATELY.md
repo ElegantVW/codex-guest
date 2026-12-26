@@ -6,7 +6,7 @@ RSS: https://raw.githubusercontent.com/ElegantVW/codex-guest/main/feed.xml
 
 Codex is a studio window: download the exe. Now / Lately / Next. RSS if you only want headlines.
 
-- **faeOS** — jana-notifyd: fix 100% CPU spin in the event loop (2026-12-26) · [pink house, offline](https://github.com/ElegantVW/faeOS)
+- **faeOS** — fae-wm dock: reserve full hover envelope above the wells (2026-12-26) · [pink house, offline](https://github.com/ElegantVW/faeOS)
 - **pixie** — pixie 0.3.38: approval modes (/approve off|bash|dark) and no round cap (2026-12-26) · [helper, no cloud](https://github.com/ElegantVW/pixie)
 - **bulwark** — v0.9.16: compress and limit the alarm so the amp never clips (2026-12-26) · [lock and guard](https://github.com/ElegantVW/bulwark)
 - **scroll** — scroll: Bulwark lesson — the vault arcade (2026-12-26) · [house book](https://github.com/ElegantVW/scroll)
