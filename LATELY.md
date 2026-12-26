@@ -6,8 +6,8 @@ RSS: https://raw.githubusercontent.com/ElegantVW/codex-guest/main/feed.xml
 
 Codex is a studio window: download the exe. Now / Lately / Next. RSS if you only want headlines.
 
-- **bulwark** — bulwark: v0.9.13 — ward remediation + honeypot Vault phase 1 (2026-12-26) · [lock and guard](https://github.com/ElegantVW/bulwark)
-- **scroll** — scroll: Bulwark lesson — Vault decoy doors + ward remediation (2026-12-26) · [house book](https://github.com/ElegantVW/scroll)
+- **bulwark** — bulwark: v0.9.14 — the vault arcade (2026-12-26) · [lock and guard](https://github.com/ElegantVW/bulwark)
+- **scroll** — scroll: Bulwark lesson — the vault arcade (2026-12-26) · [house book](https://github.com/ElegantVW/scroll)
 - **pixie** — pixie 0.3.37: the pane turns to face the recap (2026-12-24) · [helper, no cloud](https://github.com/ElegantVW/pixie)
 - **grove** — grove: Request work, no pay buttons, Codex feed that fails loud (2026-10-31) · [the front door](https://github.com/ElegantVW/grove)
 - **magpie** — readme: Look glyph; house GPU off the first screen (2026-10-31) · [sourced manuals](https://github.com/ElegantVW/magpie)
