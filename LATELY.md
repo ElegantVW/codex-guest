@@ -6,9 +6,9 @@ RSS: https://raw.githubusercontent.com/ElegantVW/codex-guest/main/feed.xml
 
 Codex is a studio window: download the exe. Now / Lately / Next. RSS if you only want headlines.
 
+- **pixie** — pixie-sub: local subtitles, ffmpeg audio -> crispasr whisper -> SRT (2026-12-26) · [helper, no cloud](https://github.com/ElegantVW/pixie)
 - **bulwark** — bulwark 0.9.19: keep ANSI highlight when truncating long rows (2026-12-26) · [lock and guard](https://github.com/ElegantVW/bulwark)
 - **faeOS** — fae-wm dock: reserve full hover envelope above the wells (2026-12-26) · [pink house, offline](https://github.com/ElegantVW/faeOS)
-- **pixie** — pixie 0.3.38: approval modes (/approve off|bash|dark) and no round cap (2026-12-26) · [helper, no cloud](https://github.com/ElegantVW/pixie)
 - **scroll** — scroll: Bulwark lesson — the vault arcade (2026-12-26) · [house book](https://github.com/ElegantVW/scroll)
 - **grove** — grove: Request work, no pay buttons, Codex feed that fails loud (2026-10-31) · [the front door](https://github.com/ElegantVW/grove)
 - **magpie** — readme: Look glyph; house GPU off the first screen (2026-10-31) · [sourced manuals](https://github.com/ElegantVW/magpie)
