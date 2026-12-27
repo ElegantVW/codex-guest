@@ -12,7 +12,7 @@ cd ~/pixie && ./build.sh install --house
 # models → ~/.local/share/pixie/models/*.gguf
 ```
 
-Then: `menagerie status all` and `pixie "hello"`. Bare `pixie` opens the dashboard (threads, New, Options). Tab / Shift-Tab cycle Runes. **C-l** look hops to a local vision mouth. Use `pixie --contact <name>` for an isolated, contact-scoped WhatsApp session with private memory and confirmation-gated sends. Options **Auto** plus local **priority** rows watch WhatsApp while the TUI is gone (`pixie --auto`). Auto answers everyone else on a small CPU mouth. Living plan: [`docs/pixie.md`](docs/pixie.md).
+Then: `menagerie status all` and `pixie "hello"`. Bare `pixie` opens the dashboard (threads, New, Options). Tab / Shift-Tab cycle Runes. **C-l** look hops to a local vision mouth. Use `pixie --contact <name>` for an isolated, contact-scoped WhatsApp session with private memory and confirmation-gated sends. Options **Auto** plus local **priority** rows watch WhatsApp while the TUI is gone (`pixie --auto`). Pixie routes Chat, Deep, Build, and Plan through dedicated model slots; see the living plan for the model/context profile: [`docs/pixie.md`](docs/pixie.md).
 
 ## Look
 
@@ -21,9 +21,9 @@ Then: `menagerie status all` and `pixie "hello"`. Bare `pixie` opens the dashboa
 
 ## Apps + ports
 
-| App | Port | Default model |
+| App | Port | Model profile |
 |-----|------|----------------|
-| pixie | 8080 | qwen3-4b (8B on this house) |
+| pixie | 8080 | Per-rune slots; recommended profile in `docs/pixie.md` |
 | magpie (external) | 8091 | qwen3-4b |
 | imp | 8082 | qwen-coder first |
 | kur (external) | 8081 | smollm2-360m |
