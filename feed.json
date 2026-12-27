@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generated": "2026-12-27T08:57:54Z",
-  "pack_sha": "0865553431ad25a2038d022dc95013c68d28bf16b074d034628e1ee7133cc538",
+  "generated": "2026-12-27T20:56:48Z",
+  "pack_sha": "5810157050f54464cc5398c4c4a26b355aa517c8752545dcc075e9ca3e1aea28",
   "creatures": [
     {
       "name": "kindling",
       "blurb": "first light",
       "url": "https://github.com/ElegantVW/kindling",
-      "commit": "CHANGELOG: release entry",
-      "date": "2026-10-11T05:40:35+01:00",
-      "sha": "fe1ab23"
+      "commit": "docs: the December work, and new glass",
+      "date": "2026-12-21T12:48:10Z",
+      "sha": "5189844"
     },
     {
       "name": "bulwark",
@@ -103,9 +103,9 @@
       "name": "grove",
       "blurb": "the front door",
       "url": "https://github.com/ElegantVW/grove",
-      "commit": "grove: Request work, no pay buttons, Codex feed that fails loud",
-      "date": "2026-10-31T00:58:33Z",
-      "sha": "d4f450f"
+      "commit": "fire: Kindling on main, with the new glass",
+      "date": "2026-12-21T12:48:11Z",
+      "sha": "f8f963f"
     }
   ],
   "files": [
