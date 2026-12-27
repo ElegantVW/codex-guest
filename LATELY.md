@@ -6,7 +6,7 @@ RSS: https://raw.githubusercontent.com/ElegantVW/codex-guest/main/feed.xml
 
 Codex is a studio window: download the exe. Now / Lately / Next. RSS if you only want headlines.
 
-- **pixie** — pixie-sub: output hygiene, keep transcripts out of git (2026-12-26) · [helper, no cloud](https://github.com/ElegantVW/pixie)
+- **pixie** — pixie 0.3.40: operating contract in the system prompt, task-agnostic plans (2026-12-27) · [helper, no cloud](https://github.com/ElegantVW/pixie)
 - **bulwark** — bulwark 0.9.19: keep ANSI highlight when truncating long rows (2026-12-26) · [lock and guard](https://github.com/ElegantVW/bulwark)
 - **faeOS** — fae-wm dock: reserve full hover envelope above the wells (2026-12-26) · [pink house, offline](https://github.com/ElegantVW/faeOS)
 - **scroll** — scroll: Bulwark lesson — the vault arcade (2026-12-26) · [house book](https://github.com/ElegantVW/scroll)

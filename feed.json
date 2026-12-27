@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated": "2026-12-26T21:35:08Z",
-  "pack_sha": "b463714935878e60698edc1d8a12f987ae6616a94de313104c35298eb5fe2805",
+  "generated": "2026-12-27T08:57:54Z",
+  "pack_sha": "0865553431ad25a2038d022dc95013c68d28bf16b074d034628e1ee7133cc538",
   "creatures": [
     {
       "name": "kindling",
@@ -23,9 +23,9 @@
       "name": "pixie",
       "blurb": "helper, no cloud",
       "url": "https://github.com/ElegantVW/pixie",
-      "commit": "pixie-sub: output hygiene, keep transcripts out of git",
-      "date": "2026-12-26T21:19:48Z",
-      "sha": "44cd227"
+      "commit": "pixie 0.3.40: operating contract in the system prompt, task-agnostic plans",
+      "date": "2026-12-27T08:45:15Z",
+      "sha": "3533fcc"
     },
     {
       "name": "magpie",
