@@ -1,5 +1,11 @@
 # Pixie changelog
 
+## 2026-12-28 direct, bounded web fetches
+
+- Direct web search supports 1-based pagination (pages 1–10, up to 8 results/page); Deep is instructed to request another page when coverage needs broadening. Added opt-in live search quality/latency and simulated slow-link timeout benchmarks.
+- Removed Magpie from Pixie's page-fetch and house-spell paths. Deep now reads HTTP(S) pages directly with curl, a 4-second connect timeout, 12-second total timeout, and a 4 MB response cap; redirects are restricted to HTTP(S). Search remains direct DuckDuckGo/Bing HTML and now gives each provider 8 seconds before trying the fallback.
+- Extract page titles, strip script/style blocks from HTML text, clamp output to 12,000 Unicode characters, and only add successfully fetched pages to the session's source ledger.
+
 ## v0.3.37 the pane turns to face the recap (2026-12-24)
 
 - A visible recap still hid in plain sight: the compact bubble is inserted at the snapshot point, mid-history, while the pane sat parked at the live bottom — so a successful compaction showed nothing where you were looking. When a recap lands with recaps visible, the pane now scrolls just far enough to park the newest recap's bottom at the pane bottom (one-shot, then normal scrolling resumes). The direct `/compact view|show|hide|on|off` toggle spells are back in the slash dispatcher as a belt-and-braces path beside the picker. 161 tests pass.
