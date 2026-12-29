@@ -16,7 +16,7 @@ Run build and development commands from the checkout root (the directory with
 `Cargo.toml` and `src/`). If `~/pixie` already exists, inspect and preserve it;
 do not clone into `~/pixie/pixie` to work around an existing directory.
 
-Then: `menagerie status all` and `pixie "hello"`. Bare `pixie` opens the dashboard (threads, New, Options). Tab / Shift-Tab cycle Runes. **C-l** look hops to a local vision mouth. Use `pixie --contact <name>` for an isolated, contact-scoped WhatsApp session with private memory and confirmation-gated sends. Options **Auto** plus local **priority** rows watch WhatsApp while the TUI is gone (`pixie --auto`). Pixie routes Chat, Deep, Build, and Plan through dedicated model slots; see the living plan for the model/context profile: [`docs/pixie.md`](docs/pixie.md).
+Then: `menagerie status all` and `pixie "hello"`. Bare `pixie` opens the dashboard (threads, New, Options). Tab / Shift-Tab cycle Runes. **C-l** look hops to a local vision mouth. Use `pixie --contact <name>` for an isolated, contact-scoped WhatsApp session with private memory and confirmation-gated sends. Options **Auto** plus the Carreira' VIP row watch WhatsApp while the TUI is gone (`pixie --auto`); Auto shares Pixie's single Menagerie model server with the TUI. Self-chat goes directly to Pixie with owner-aware context. Pixie routes Chat, Deep, Build, and Plan through dedicated model slots; see the living plan for the model/context profile: [`docs/pixie.md`](docs/pixie.md).
 
 ## Look
 

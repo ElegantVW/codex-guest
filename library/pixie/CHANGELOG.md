@@ -1,5 +1,9 @@
 # Pixie changelog
 
+## 2026-12-29 owner-aware WhatsApp self-chat
+
+- Message-yourself now goes directly to Pixie with private context identifying Gil (Evenweaker) as creator/admin, without titles or flattery. Removed the old three-choice self/shop menus, workshop/Bay and Korda WhatsApp routes, and the obsolete `--wa-self` Korda door. Carreira' is the sole configured VIP; Rodas is no longer specially routed.
+
 ## 2026-12-28 direct, bounded web fetches
 
 - Direct web search supports 1-based pagination (pages 1–10, up to 8 results/page); Deep is instructed to request another page when coverage needs broadening. Added opt-in live search quality/latency and simulated slow-link timeout benchmarks.
