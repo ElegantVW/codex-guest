@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated": "2026-12-29T13:20:05Z",
-  "pack_sha": "03cc42fe33955bc10ee88752a0694df344e40b526992ca2abc379b0beb2af76d",
+  "generated": "2026-12-29T18:29:17Z",
+  "pack_sha": "2fd902679571abe695915235e78303b8d81b50fd421c5cfa8de63f45ba8ec043",
   "creatures": [
     {
       "name": "kindling",
@@ -23,9 +23,9 @@
       "name": "pixie",
       "blurb": "helper, no cloud",
       "url": "https://github.com/ElegantVW/pixie",
-      "commit": "",
-      "date": "",
-      "sha": ""
+      "commit": "Update pixie system with comprehensive changes including documentation, configuration, and core functionality updates",
+      "date": "2026-12-28T19:11:50Z",
+      "sha": "b1b7b2b"
     },
     {
       "name": "magpie",
