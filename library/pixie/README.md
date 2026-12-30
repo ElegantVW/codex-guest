@@ -18,7 +18,7 @@ do not clone into `~/pixie/pixie` to work around an existing directory.
 
 Then: `menagerie status all` and `pixie "hello"`. Bare `pixie` opens the persistent harness: chat history and New Chat on the left, Options and Inbox below it, the current conversation and prompt in the middle, and unread counts plus local host resources along the bottom. Tab / Shift-Tab cycle Runes. **C-l** look hops to a local vision mouth. Use `pixie --contact <name>` for an isolated, contact-scoped WhatsApp session with private memory and confirmation-gated sends.
 
-The Inbox stores WhatsApp owner-directed messages durably. Opening an inbox item marks it read and opens the exact WhatsApp contact; archive and delete stay local actions. First-run setup can configure the owner name and email and offer a terminal QR login for `wacli`. Pixie sends only a fixed, privacy-safe Goblin email notice; it does not email the sender or message body. Jana notices can open the Inbox on click. The shared PT/EN trigger classifier also runs web-search preflight in WhatsApp Auto and the TUI. Options **Auto** plus the Carreira' VIP row watch WhatsApp while the TUI is gone (`pixie --auto`); Auto shares Pixie's single Menagerie model server with the TUI. Self-chat goes directly to Pixie with owner-aware context. Pixie routes Chat, Deep, Build, and Plan through dedicated model slots; see the living plan for the model/context profile: [`docs/pixie.md`](docs/pixie.md).
+The Inbox stores WhatsApp owner-directed messages durably. Opening an inbox item marks it read and opens the exact WhatsApp contact; archive and delete stay local actions. First-run setup can configure the owner name and email and offer a terminal QR login for `wacli`. Pixie sends only a fixed, privacy-safe Goblin email notice; it does not email the sender or message body. Jana notices can open the Inbox on click. The shared PT/EN trigger classifier also runs web-search preflight in WhatsApp Auto and the TUI. Options **Auto** plus the Carreira' VIP row watch WhatsApp while the TUI is gone (`pixie --auto`); Auto shares Pixie's single Menagerie model server with the TUI. Self-chat goes directly to Pixie with owner-aware context. Chat is the shared Chat/Deep/Build model default, with optional Deep and Code overrides; Plan retains its separate slot. See [`docs/pixie.md`](docs/pixie.md) for model/context limits.
 
 ## Look
 
@@ -29,7 +29,7 @@ The Inbox stores WhatsApp owner-directed messages durably. Opening an inbox item
 
 | App | Port | Model profile |
 |-----|------|----------------|
-| pixie | 8080 | Per-rune slots; recommended profile in `docs/pixie.md` |
+| pixie | 8080 | Shared Chat/Deep/Build default with optional rune overrides; Plan slot is separate |
 | magpie (external) | 8091 | qwen3-4b |
 | imp | 8082 | qwen-coder first |
 | kur (external) | 8081 | smollm2-360m |
