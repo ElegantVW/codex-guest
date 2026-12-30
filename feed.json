@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated": "2026-12-30T11:01:27Z",
-  "pack_sha": "5997c0bd4d29f63d1260ade6a62f6270ea98f1c0e7fe8f5e2a2662cd260bcef7",
+  "generated": "2026-12-30T11:22:09Z",
+  "pack_sha": "01655feea55f778f152dfbedfe7a6fe6e37df1221498626480ae341dcdfc5114",
   "creatures": [
     {
       "name": "kindling",
@@ -23,9 +23,9 @@
       "name": "pixie",
       "blurb": "helper, no cloud",
       "url": "https://github.com/ElegantVW/pixie",
-      "commit": "Update pixie system with comprehensive changes including documentation, configuration, and core functionality updates",
-      "date": "2026-12-28T19:11:50Z",
-      "sha": "b1b7b2b"
+      "commit": "Remove all-ages image prompt restriction",
+      "date": "2026-12-29T21:26:55Z",
+      "sha": "9701439"
     },
     {
       "name": "magpie",
