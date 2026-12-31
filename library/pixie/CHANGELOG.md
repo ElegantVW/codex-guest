@@ -1,5 +1,15 @@
 # Pixie changelog
 
+## 2026-12-31 higher reply ceiling
+
+- Raised the main chat request output cap from 32,768 to 65,536 tokens so the selected server context is the binding ceiling instead of `max_tokens`.
+- Verified the Qwen3-4B and Qwen3.5-4B model context metadata at 262,144 tokens and stopped the unknown-model 8K clamp from shrinking Pixie's configured server context. Fixed the context-metadata unit test.
+
+## 2026-12-31 mouse text selection and clipboard copy
+
+- Drag with the left mouse button over chat output to select assistant replies, tool errors, and file-card text. Releasing copies the selection to the clipboard automatically (native wl-copy/xclip/xsel when available, otherwise OSC 52). Wide characters and soft-wrapped lines are preserved cleanly; selected text stays highlighted until the next click or Esc.
+- A small clipboard popup confirms the copied character count. It dismisses on click or after 10 seconds. Existing wheel scrolling, sidebar clicks, and file-card clicks remain intact.
+
 ## 2026-12-29 owner-aware WhatsApp self-chat
 
 - Message-yourself now goes directly to Pixie with private context identifying Gil (Evenweaker) as creator/admin, without titles or flattery. Removed the old three-choice self/shop menus, workshop/Bay and Korda WhatsApp routes, and the obsolete `--wa-self` Korda door. Carreira' is the sole configured VIP; Rodas is no longer specially routed.
