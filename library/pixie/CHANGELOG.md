@@ -1,5 +1,11 @@
 # Pixie changelog
 
+## 2026-12-31 ask the user
+
+- Added two interactive tools across Chat, Deep, Build, and Plan: `ask_user` for one free-text question, and `ask_user_choice` for 3–4 concrete options with one exact-label recommendation and a short `why`.
+- The TUI shows a modal question card. Choice mode supports ↑/↓, j/k, or 1–4 with Enter; free-text mode uses the composer with Shift+Enter newlines and Enter to send. Esc dismisses the question and returns `cancelled: true`, and the model is instructed not to re-ask.
+- Answers render as compact Q/A tool cards (including after session reload), with a larger result cap so long answers are preserved. Non-interactive callers (one-shot, WhatsApp Auto, contact sessions) fail with a clear error, and Auto/contact allowlists exclude the question tools.
+
 ## 2026-12-31 Shift+Enter newlines in chat
 
 - Enabled the Kitty keyboard-enhancement protocol while Pixie's TUI is active (restored on exit and around suspended editor/picker/auth screens), so terminals distinguish Shift+Enter from Enter.
