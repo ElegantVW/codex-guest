@@ -1,5 +1,10 @@
 # Pixie changelog
 
+## 2026-12-31 Shift+Enter newlines in chat
+
+- Enabled the Kitty keyboard-enhancement protocol while Pixie's TUI is active (restored on exit and around suspended editor/picker/auth screens), so terminals distinguish Shift+Enter from Enter.
+- Shift+Enter now inserts a newline in the main chat composer as well as the Image prompt; Enter still sends/generates. Terminals without keyboard enhancement keep existing behavior.
+
 ## 2026-12-31 higher reply ceiling
 
 - Raised the main chat request output cap from 32,768 to 65,536 tokens so the selected server context is the binding ceiling instead of `max_tokens`.
