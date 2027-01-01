@@ -6,8 +6,8 @@ RSS: https://raw.githubusercontent.com/ElegantVW/codex-guest/main/feed.xml
 
 Codex is a studio window: download the exe. Now / Lately / Next. RSS if you only want headlines.
 
-- **pixie** — Remove all-ages image prompt restriction (2026-12-29) · [helper, no cloud](https://github.com/ElegantVW/pixie)
-- **bulwark** — bulwark 0.9.19: keep ANSI highlight when truncating long rows (2026-12-26) · [lock and guard](https://github.com/ElegantVW/bulwark)
+- **bulwark** — Updated security features after audit and analysis of previous version (2027-01-01) · [lock and guard](https://github.com/ElegantVW/bulwark)
+- **pixie** — added inbox.rs, notifications.rs, plan.src, triggers.rs (2027-01-01) · [helper, no cloud](https://github.com/ElegantVW/pixie)
 - **faeOS** — fae-wm dock: reserve full hover envelope above the wells (2026-12-26) · [pink house, offline](https://github.com/ElegantVW/faeOS)
 - **scroll** — scroll: Bulwark lesson — the vault arcade (2026-12-26) · [house book](https://github.com/ElegantVW/scroll)
 - **grove** — fire: Kindling on main, with the new glass (2026-12-21) · [the front door](https://github.com/ElegantVW/grove)

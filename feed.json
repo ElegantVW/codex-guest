@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated": "2027-01-01T05:54:23Z",
-  "pack_sha": "270f5f767e68feb0e6af9629879af3e8eb3af67600ca2d338e472171716ebc61",
+  "generated": "2027-01-01T20:57:04Z",
+  "pack_sha": "2503a300c06a53e147d58373364f50834b04b311b5d1dcb4d486f5533e8f3f12",
   "creatures": [
     {
       "name": "kindling",
@@ -15,17 +15,17 @@
       "name": "bulwark",
       "blurb": "lock and guard",
       "url": "https://github.com/ElegantVW/bulwark",
-      "commit": "bulwark 0.9.19: keep ANSI highlight when truncating long rows",
-      "date": "2026-12-26T19:54:31Z",
-      "sha": "b17202c"
+      "commit": "Updated security features after audit and analysis of previous version",
+      "date": "2027-01-01T20:43:34Z",
+      "sha": "e515745"
     },
     {
       "name": "pixie",
       "blurb": "helper, no cloud",
       "url": "https://github.com/ElegantVW/pixie",
-      "commit": "Remove all-ages image prompt restriction",
-      "date": "2026-12-29T21:26:55Z",
-      "sha": "9701439"
+      "commit": "added inbox.rs, notifications.rs, plan.src, triggers.rs",
+      "date": "2027-01-01T20:38:24Z",
+      "sha": "2cc1598"
     },
     {
       "name": "magpie",
