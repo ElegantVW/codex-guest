@@ -1,5 +1,13 @@
 # Pixie changelog
 
+## 2027-01-01 reliable Plan → Build handoff
+
+- Plan state is explicit: `write_plan` writes a cache-only `<session>.md` draft and clears any prior approval; approval freezes `<session>.approved.md` for Build. Incomplete plans (missing goal, todos, steps, or verify) are rejected without overwriting the draft, and unapproved drafts are never implemented.
+- Plan approval and `/plan build` share one transactional handoff: validate, freeze the snapshot, resolve the Build model and handoff prompt using the plan's workspace, switch runes, then log the transition only after the switch and send succeed. Failed mouth hops restore the previous rune/planner state with a clear error; the handoff prompt no longer hardcodes `~/pixie`.
+- Build reads only the frozen approved snapshot and can call the new `complete_plan_todo` tool to mark 1-based todos done/open. Progress is stored in `<session>.progress.json`, fingerprint-bound to the approved snapshot, shown across turns, and reset when a new plan is approved.
+- `write_plan` now accepts optional `workspace`, array/object/newline list inputs, and string or array `verify`. Plan-mode prompts nudge once per turn when a plan is returned as prose instead of calling `write_plan`.
+- The plan menu and `/plan view` show Draft/Approved status, workspace, missing-section warnings, and todo progress; `/plan drop` removes draft, approved snapshot, and progress together. Menu keys consume only j/k/arrows/Enter/y/e/n/Esc; other keys close the menu and reach the composer. Plan-file reads and truncation are UTF-8-safe and refuse symlinked path components. 286 tests pass, 2 ignored.
+
 ## 2026-12-31 ask the user
 
 - Added two interactive tools across Chat, Deep, Build, and Plan: `ask_user` for one free-text question, and `ask_user_choice` for 3–4 concrete options with one exact-label recommendation and a short `why`.
